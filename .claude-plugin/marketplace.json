@@ -1,0 +1,15 @@
+{
+  "name": "stock-market-skills",
+  "owner": {
+    "name": "Abhi Bavishi"
+  },
+  "description": "Stock market analysis skills for Claude Code.",
+  "plugins": [
+    {
+      "name": "stock-analyst",
+      "source": "./stock-analyst",
+      "description": "Equity research analyst: single-stock deep dives, technical analysis, portfolio risk review, and market synthesis with best/median/worst scenario projections and a risk-reward gate. Never gives buy/sell/hold recommendations.",
+      "version": "1.0.0"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "stock-analyst",
+  "description": "Equity research analyst: single-stock deep dives, technical analysis (RSI/MACD/moving averages), portfolio risk review, and market synthesis. Produces descriptive findings plus best/median/worst scenario projections with a reward:risk > 2:1 gate. Never gives buy/sell/hold recommendations.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Abhi Bavishi"
+  },
+  "license": "MIT",
+  "keywords": [
+    "stocks",
+    "equity",
+    "finance",
+    "technical-analysis",
+    "portfolio",
+    "valuation",
+    "investing-research",
+    "yfinance"
+  ],
+  "homepage": "https://github.com/abhibavishi/stock-market-skills",
+  "repository": "https://github.com/abhibavishi/stock-market-skills"
+}
